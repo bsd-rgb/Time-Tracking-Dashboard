@@ -40,3 +40,5 @@ npm-debug.log*
 Thumbs.db
 preview.jpg
 README-template.md
+.prettierrc
+notes.md

@@ -29,8 +29,18 @@
   --BGCOLOR: #0e1323;
   --BGCOLOR-CARD-HEADING-MAIN: #5747ea;
   --BGCOLOR-CARD: #1c204b;
+  --COLOR-CARD-ORANGE: #ff8b64;
+  --COLOR-CARD-BLUE: #55c2e6;
+  --COLOR-CARD-PINK: #ff5e7d;
+  --COLOR-CARD-GREEN: #4bcf82;
+  --COLOR-CARD-YELLOW: #f1c75b;
+  --COLOR-CARD-PURPLE: #7335d2;
   --FONT-COLOR: #fff;
   --FONT-COLOR-GRAY: #d8d8d8;
+  --FONT-COLOR-PREVIOUS: #bbc0ff;
+
+  /* Border Radius */
+  --BORDER-RADIUS-CARD: 1.5rem;
 }
 
 /* CSS Reset */
@@ -97,6 +107,10 @@ body {
   max-width: 35rem;
 }
 
+/************************/
+/* DASHBOARD HEADER */
+/************************/
+
 .dashboard__heading {
   margin-bottom: 2.6rem;
 }
@@ -108,9 +122,8 @@ body {
   gap: 2.6rem;
   padding: 2em;
   font-weight: 300;
-  border-radius: 1.5rem;
+  border-radius: var(--BORDER-RADIUS-CARD);
   position: relative;
-  z-index: 100;
   margin-bottom: -2rem;
 }
 
@@ -137,5 +150,82 @@ body {
   color: #33397a;
   padding: 1.6em;
   padding-top: 2.4em;
-  border-radius: 1.5rem;
+  border-radius: var(--BORDER-RADIUS-CARD);
+}
+
+/************************/
+/* CARD STYLE */
+/************************/
+
+.dashboard__card {
+  margin-bottom: 3.2rem;
+}
+
+.card__img {
+  border-radius: var(--BORDER-RADIUS-CARD);
+  position: relative;
+  overflow: hidden;
+  height: 7rem;
+}
+
+.card__img img {
+  position: absolute;
+  top: -1rem;
+  right: 2rem;
+}
+
+.card__text {
+  background-color: var(--BGCOLOR-CARD);
+  padding: 1.8em 1.2em;
+  border-radius: var(--BORDER-RADIUS-CARD);
+}
+
+.text__heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2.4rem;
+}
+
+.card__text {
+  margin-top: -2.8rem;
+  position: relative;
+}
+
+.text__content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4rem;
+}
+
+.text__hours {
+  font-size: 3.2rem;
+  font-weight: 300;
+  line-height: 3.8rem;
+}
+
+.text__previous {
+  font-size: 1.5rem;
+  line-height: 1.8rem;
+  color: var(--FONT-COLOR-PREVIOUS);
+}
+
+.card__img.work {
+  background-color: var(--COLOR-CARD-ORANGE);
+}
+.card__img.play {
+  background-color: var(--COLOR-CARD-BLUE);
+}
+.card__img.study {
+  background-color: var(--COLOR-CARD-PINK);
+}
+.card__img.exercise {
+  background-color: var(--COLOR-CARD-GREEN);
+}
+.card__img.social {
+  background-color: var(--COLOR-CARD-PURPLE);
+}
+.card__img.self-care {
+  background-color: var(--COLOR-CARD-YELLOW);
 }

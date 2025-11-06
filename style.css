@@ -50,6 +50,13 @@ select {
   border-color: transparent;
 }
 
+h1,
+h2,
+h3,
+h4 {
+  text-wrap: balance;
+}
+
 a {
   text-decoration: none;
   color: inherit;
@@ -66,4 +73,11 @@ html {
 
 body {
   font-family: 'Rubik', sans-serif;
+}
+.attribution {
+  font-size: 11px;
+  text-align: center;
+}
+.attribution a {
+  color: hsl(228, 45%, 44%);
 }

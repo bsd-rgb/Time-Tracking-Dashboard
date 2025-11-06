@@ -6,109 +6,113 @@
     <!-- displays site properly based on user's device -->
 
     <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png" />
-    <!-- <link rel="stylesheet" href="./style.css" /> -->
+    <link rel="stylesheet" href="./style.css" />
     <script defer src="./script.js"></script>
     <title>Frontend Mentor | Time tracking dashboard</title>
   </head>
   <body>
     <main>
       <aside class="dashboard">
-        <div class="dashboard__heading">
-          <img src="./assets/images/image-jeremy.png" alt="dashboard image of Jeremy" />
-          <p><span>Report for</span><br />Jeremy Robson</p>
-          <ul class="dashboard__frequency">
-            <li class="frequency__item" id="daily"><a href="#" class="frequency__link">Daily</a></li>
-            <li class="frequency__item" id="weekly"><a href="#" class="frequency__link">Weekly</a></li>
-            <li class="frequency__item" id="monthly"><a href="#" class="frequency__link">Monthly</a></li>
-          </ul>
-        </div>
-        <div class="dashboard__card">
-          <div class="card__img work">
-            <img src="./assets/images/icon-work.svg" alt="briefcase icon" />
-          </div>
-          <div class="card__text">
-            <div class="text__heading">
-              <p>Work</p>
-              <img src="./assets/images/icon-ellipsis.svg" />
+        <div class="container">
+          <div class="dashboard__heading">
+            <div class="heading__intro">
+              <img class="avatar-img" src="./assets/images/image-jeremy.png" alt="dashboard image of Jeremy" />
+              <p><span class="report-for">Report for</span><br /><span class="user-name"> Jeremy Robson</span></p>
             </div>
-            <div class="text__content">
-              <p>5hrs</p>
-              <p>Previously - 7hrs</p>
-            </div>
+            <ul class="dashboard__frequency">
+              <li class="frequency__item" id="daily"><a href="#" class="frequency__link">Daily</a></li>
+              <li class="frequency__item" id="weekly"><a href="#" class="frequency__link">Weekly</a></li>
+              <li class="frequency__item" id="monthly"><a href="#" class="frequency__link">Monthly</a></li>
+            </ul>
           </div>
-        </div>
-        <div class="dashboard__card">
-          <div class="card__img play">
-            <img src="./assets/images/icon-play.svg" alt="game controller icon" />
-          </div>
-          <div class="card__text">
-            <div class="text__heading">
-              <p>Play</p>
-              <img src="./assets/images/icon-ellipsis.svg" />
+          <div class="dashboard__card">
+            <div class="card__img work">
+              <img src="./assets/images/icon-work.svg" alt="briefcase icon" />
             </div>
-            <div class="text__content">
-              <p>1hrs</p>
-              <p>Previously - 2hrs</p>
+            <div class="card__text">
+              <div class="text__heading">
+                <p>Work</p>
+                <img src="./assets/images/icon-ellipsis.svg" />
+              </div>
+              <div class="text__content">
+                <p>5hrs</p>
+                <p>Previously - 7hrs</p>
+              </div>
             </div>
           </div>
-        </div>
-        <div class="dashboard__card">
-          <div class="card__img study">
-            <img src="./assets/images/icon-study.svg" alt="open book icon" />
-          </div>
-          <div class="card__text">
-            <div class="text__heading">
-              <p>Study</p>
-              <img src="./assets/images/icon-ellipsis.svg" />
+          <div class="dashboard__card">
+            <div class="card__img play">
+              <img src="./assets/images/icon-play.svg" alt="game controller icon" />
             </div>
-            <div class="text__content">
-              <p>0hr</p>
-              <p>Previously - 1hr</p>
-            </div>
-          </div>
-        </div>
-        <div class="dashboard__card">
-          <div class="card__img exercise">
-            <img src="./assets/images/icon-exercise.svg" alt="icon of a person running" />
-          </div>
-          <div class="card__text">
-            <div class="text__heading">
-              <p>Exercise</p>
-              <img src="./assets/images/icon-ellipsis.svg" />
-            </div>
-            <div class="text__content">
-              <p>1hr</p>
-              <p>Previously - 1hr</p>
+            <div class="card__text">
+              <div class="text__heading">
+                <p>Play</p>
+                <img src="./assets/images/icon-ellipsis.svg" />
+              </div>
+              <div class="text__content">
+                <p>1hrs</p>
+                <p>Previously - 2hrs</p>
+              </div>
             </div>
           </div>
-        </div>
-        <div class="dashboard__card">
-          <div class="card__img social">
-            <img src="./assets/images/icon-social.svg" alt="message icon" />
-          </div>
-          <div class="card__text">
-            <div class="text__heading">
-              <p>Social</p>
-              <img src="./assets/images/icon-ellipsis.svg" />
+          <div class="dashboard__card">
+            <div class="card__img study">
+              <img src="./assets/images/icon-study.svg" alt="open book icon" />
             </div>
-            <div class="text__content">
-              <p>1hr</p>
-              <p>Previously - 3hrs</p>
+            <div class="card__text">
+              <div class="text__heading">
+                <p>Study</p>
+                <img src="./assets/images/icon-ellipsis.svg" />
+              </div>
+              <div class="text__content">
+                <p>0hr</p>
+                <p>Previously - 1hr</p>
+              </div>
             </div>
           </div>
-        </div>
-        <div class="dashboard__card">
-          <div class="card__img self-care">
-            <img src="./assets/images/icon-self-care.svg" alt="heart with bandage icon" />
-          </div>
-          <div class="card__text">
-            <div class="text__heading">
-              <p>Social</p>
-              <img src="./assets/images/icon-ellipsis.svg" />
+          <div class="dashboard__card">
+            <div class="card__img exercise">
+              <img src="./assets/images/icon-exercise.svg" alt="icon of a person running" />
             </div>
-            <div class="text__content">
-              <p>0hr</p>
-              <p>Previously - 1hr</p>
+            <div class="card__text">
+              <div class="text__heading">
+                <p>Exercise</p>
+                <img src="./assets/images/icon-ellipsis.svg" />
+              </div>
+              <div class="text__content">
+                <p>1hr</p>
+                <p>Previously - 1hr</p>
+              </div>
+            </div>
+          </div>
+          <div class="dashboard__card">
+            <div class="card__img social">
+              <img src="./assets/images/icon-social.svg" alt="message icon" />
+            </div>
+            <div class="card__text">
+              <div class="text__heading">
+                <p>Social</p>
+                <img src="./assets/images/icon-ellipsis.svg" />
+              </div>
+              <div class="text__content">
+                <p>1hr</p>
+                <p>Previously - 3hrs</p>
+              </div>
+            </div>
+          </div>
+          <div class="dashboard__card">
+            <div class="card__img self-care">
+              <img src="./assets/images/icon-self-care.svg" alt="heart with bandage icon" />
+            </div>
+            <div class="card__text">
+              <div class="text__heading">
+                <p>Social</p>
+                <img src="./assets/images/icon-ellipsis.svg" />
+              </div>
+              <div class="text__content">
+                <p>0hr</p>
+                <p>Previously - 1hr</p>
+              </div>
             </div>
           </div>
         </div>

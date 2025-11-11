@@ -200,13 +200,13 @@ body {
   gap: 4rem;
 }
 
-.text__hours {
+.hours-current {
   font-size: 3.2rem;
   font-weight: 300;
   line-height: 3.8rem;
 }
 
-.text__previous {
+.hours-previous {
   font-size: 1.5rem;
   line-height: 1.8rem;
   color: var(--FONT-COLOR-PREVIOUS);
@@ -229,6 +229,10 @@ body {
 }
 .card__img.self-care {
   background-color: var(--COLOR-CARD-YELLOW);
+}
+
+.active {
+  color: var(--FONT-COLOR-GRAY);
 }
 
 /************************/
@@ -275,7 +279,7 @@ body {
     gap: 1.6rem;
   }
 
-  .text__hours {
+  .hours-current {
     font-size: 4rem;
     line-height: 4.7rem;
   }
@@ -333,7 +337,7 @@ body {
     padding: 1.8em;
   }
 
-  .text__hours {
+  .hours-current {
     font-size: 5.6rem;
     line-height: 6.6rem;
   }

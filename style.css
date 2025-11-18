@@ -247,6 +247,12 @@ body {
   color: var(--FONT-COLOR-GRAY);
 }
 
+/* FOOTER */
+
+.attribution {
+  text-align: center;
+}
+
 /************************/
 /* MEDIA QUERIES */
 /************************/
